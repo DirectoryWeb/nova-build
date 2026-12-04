@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>NOVA BUILD | Custom homes, designed and built</title>
+  <meta name="description" content="Custom residences, designed and built under one roof. Fixed price, fixed timeline, in writing.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;500;600;700&family=Newsreader:wght@400&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try{var d=document.documentElement;d.classList.add("js");if(!sessionStorage.nbIntro&&!matchMedia("(prefers-reduced-motion: reduce)").matches)d.classList.add("intro-active")}catch(e){}</script>
+</head>
+<body>
+
+  <!-- Заставка: показывается один раз за сессию, повтор — кнопка Replay intro в подвале -->
+  <div class="intro" role="region" aria-label="Introduction">
+    <button class="intro__skip" type="button">Skip intro</button>
+    <div class="intro__img"><img alt="" width="1920" height="741"></div>
+    <p class="intro__brand">NOVA BUILD</p>
+    <p class="intro__line"><span><i>Homes</i></span> <span><i>built</i></span> <span><i>to</i></span> <span><i>be</i></span> <span><i>lived</i></span> <span><i>in.</i></span></p>
+  </div>
+
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="#top">NOVA BUILD</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" aria-label="Main">
+        <a href="#process">Process</a>
+        <a href="#projects">Projects</a>
+        <a href="#guarantees">Guarantees</a>
+        <a href="#about">About</a>
+        <a class="cta" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- 1. Hero -->
+    <section class="hero">
+      <img src="images/hero.webp" alt="Modern two-storey house with warm lit windows at dusk, surrounded by pine trees" width="1920" height="741">
+      <div class="wrap">
+        <h1>Homes built to be lived in.</h1>
+        <p>Custom residences, designed and built under one roof.</p>
+        <a class="btn" href="#projects">View projects</a>
+      </div>
+    </section>
+
+    <!-- 3. Process -->
+    <section class="band band--alt" id="process">
+      <div class="wrap">
+        <h2>Your timeline, in writing.</h2>
+        <p class="lead">Every stage has a start and an end date in your contract before we break ground.</p>
+        <div class="steps">
+          <div class="step"><b>1</b><h3>Design</h3><p>6 to 8 weeks</p></div>
+          <div class="step"><b>2</b><h3>Foundation</h3><p>4 to 6 weeks</p></div>
+          <div class="step"><b>3</b><h3>Construction</h3><p>8 to 12 months</p></div>
+          <div class="step"><b>4</b><h3>Handover</h3><p>2 weeks</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Behind the walls: история строительства при прокрутке. Новая стадия = ещё один <figure class="stage"> -->
+    <section class="story" id="story" aria-labelledby="story-h">
+      <div class="story__pin">
+        <div class="story__stages">
+          <figure class="stage" data-label="The frame"><img src="images/behind-frame-full.webp" alt="Timber frame of a house under construction on a concrete foundation" width="2352" height="1452" loading="lazy"><figcaption>The frame</figcaption></figure>
+          <figure class="stage" data-label="The finished home"><img src="images/hero.webp" alt="The finished modern house, lit at dusk among pine trees" width="1920" height="741" loading="lazy"><figcaption>The finished home</figcaption></figure>
+        </div>
+        <div class="story__txt wrap">
+          <p class="story__label" aria-hidden="true"></p>
+          <h2 id="story-h">See what’s behind the walls.</h2>
+          <p class="lead">Most of a home is hidden once it’s finished. We photograph every stage, so you can see the work you’re paying for.</p>
+          <div class="story__bar" aria-hidden="true"><i></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Projects -->
+    <section class="band" id="projects">
+      <div class="wrap">
+        <h2>Selected homes</h2>
+        <div class="grid3">
+          <figure class="card">
+            <button class="ph" type="button" data-full="images/project-gable-villa-full.webp" data-name="Gable House" data-alt="Gable house with timber cladding and large glazing, lit at dusk" aria-label="Open Gable House photo"><img src="images/project-gable-villa.webp" alt="" width="936" height="624" loading="lazy"></button>
+            <figcaption><strong>Gable House</strong><span>Timber cladding, white render</span></figcaption>
+          </figure>
+          <figure class="card">
+            <button class="ph" type="button" data-full="images/project-white-house-full.webp" data-name="Terrace House" data-alt="Two-storey white modern house with a glazed balcony" aria-label="Open Terrace House photo"><img src="images/project-white-house.webp" alt="" width="936" height="624" loading="lazy"></button>
+            <figcaption><strong>Terrace House</strong><span>White render, glazed terrace</span></figcaption>
+          </figure>
+          <figure class="card">
+            <button class="ph" type="button" data-full="images/project-dark-house-full.webp" data-name="Slate House" data-alt="Single-storey house with dark cladding and warm interior lighting" aria-label="Open Slate House photo"><img src="images/project-dark-house.webp" alt="" width="936" height="624" loading="lazy"></button>
+            <figcaption><strong>Slate House</strong><span>Single storey, dark cladding</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Guarantees -->
+    <section class="band band--dark" id="guarantees">
+      <div class="wrap">
+        <h2>A fixed price, in writing.</h2>
+        <div class="rows">
+          <div class="row"><h3>Fixed estimate</h3><p>If the cost rises because of us, we cover the difference.</p></div>
+          <div class="row"><h3>Structural warranty</h3><p>10 years on foundations, frame and roof.</p></div>
+          <div class="row"><h3>Every stage inspected</h3><p>We don’t close a stage until you sign it off.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. About + review -->
+    <section class="band" id="about">
+      <div class="wrap split">
+        <img src="images/about-team.webp" alt="Three builders in hard hats reviewing plans in front of a building site" width="1526" height="664" loading="lazy">
+        <div>
+          <h2>Meet the team.</h2>
+          <p class="lead">Architects, site managers and joiners working under one roof, from the first sketch to the handover.</p>
+          <blockquote>“We always knew what was happening on site, and the price never moved.”
+            <cite>Homeowner, Slate House (demo review)</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Contact -->
+    <img class="strip" src="images/contact-interior.webp" alt="Bright living room with a sofa, open kitchen and tall windows onto the garden" width="1528" height="664" loading="lazy">
+    <section class="band band--dark" id="contact">
+      <div class="wrap split">
+        <div>
+          <h2>Let’s talk about your home.</h2>
+          <p class="lead">Tell us about your plot and your plans. We’ll reply within two working days.</p>
+        </div>
+        <form id="request" novalidate>
+          <div><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div>
+          <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <div><label for="type">Project type</label><input id="type" name="type" placeholder="New build, renovation, extension"></div>
+          <div><label for="place">Location</label><input id="place" name="place"></div>
+          <div><label for="msg">Describe your project</label><textarea id="msg" name="msg"></textarea></div>
+          <button class="btn" type="submit">Send request</button>
+          <p class="sent" id="sent" role="status" hidden>Thank you. This is a demo form, so nothing was sent.</p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© NOVA BUILD. A fictional company and a concept project. Photos are AI-generated illustrations; figures and reviews are demonstration content.</p>
+      <button class="replay" type="button">Replay intro</button>
+    </div>
+  </footer>
+
+  <div class="lb" role="dialog" aria-modal="true" aria-label="Project photo" aria-hidden="true">
+    <button class="x" type="button" aria-label="Close">×</button>
+    <button class="prev" type="button" aria-label="Previous photo">‹</button>
+    <figure><img alt=""><figcaption></figcaption></figure>
+    <button class="next" type="button" aria-label="Next photo">›</button>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
