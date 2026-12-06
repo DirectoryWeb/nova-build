@@ -107,6 +107,18 @@
     addEventListener("scroll", tick, { passive: true }); addEventListener("resize", tick); frame();
   }
 
-  // 4. Форма: пока ничего не отправляет, показывает сообщение «это демо»
-  $("#request").addEventListener("submit", e => { e.preventDefault(); $("#sent").hidden = false; });
+    // 4. Форма: заявка уходит в Web3Forms, а он пересылает её на почту проекта
+  const form = $("#request"), sent = $("#sent"), sendBtn = $("button[type=submit]", form);
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    sendBtn.disabled = true; sent.hidden = false; sent.textContent = "Sending…";
+    try {
+      const r = await fetch("https://api.web3forms.com/submit", { method: "POST", headers: { Accept: "application/json" }, body: new FormData(form) });
+      const d = await r.json();
+      if (!d.success) throw new Error(d.message);
+      form.reset(); sent.textContent = "Thank you. We’ve received your request and will reply within two working days.";
+    } catch (err) { sent.textContent = "Something went wrong. Please try again in a moment."; }
+    sendBtn.disabled = false;
+  });
 })();
